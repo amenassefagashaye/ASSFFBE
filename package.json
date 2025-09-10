@@ -1,0 +1,11 @@
+{
+  "name": "realtime-bingo-backend",
+  "version": "1.0.0",
+  "description": "Vercel serverless APIs for realtime bingo (uses Firebase Realtime DB via REST).",
+  "main": "index.js",
+  "scripts": {},
+  "author": "You",
+  "license": "MIT",
+  "engines": { "node": "18.x" },
+  "dependencies": {}
+}
